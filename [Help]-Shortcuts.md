@@ -1,5 +1,3 @@
-# Shortcuts
-
 Available shortcuts on `Linux`, `Windows` and `macOS` are:
 
 | Keys       | Description                                        |
