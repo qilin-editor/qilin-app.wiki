@@ -1,5 +1,3 @@
-# Writing KaTeX in Qilin
-
 ## Markdown template:
 
 ```markdown
