@@ -1,5 +1,3 @@
-# Writing AsciiMath in Qilin
-
 ## Markdown template:
 
 ```markdown
