@@ -10,4 +10,4 @@
 
 ## KaTeX syntax:
 
-For function support and KaTeX syntax, please, reffer to the [official KaTeX documentation](https://khan.github.io/KaTeX/function-support.html).
+For function support and KaTeX syntax, please, refer to the [official KaTeX documentation](https://khan.github.io/KaTeX/function-support.html).
