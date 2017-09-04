@@ -1,5 +1,3 @@
-# Qilin Editor
-
 **Qilin** is a free, open-source text editor developed for exact sciences in mind. It fully supports [`KaTeX`](https://khan.github.io/KaTeX/) and [`AsciiMath`](http://asciimath.org/), partially [`LaTeX`](https://www.latex-project.org/). Qilin works on each desktop platform - it is based on `Chromium` and `Node.js`, licensed under the *BSD-3-Clause* license.
 
 ## Table of contents
